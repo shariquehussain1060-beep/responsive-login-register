@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Register</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="index.html">ApexPlanet</a>
+
+</div>
+
+</nav>
+
+<div class="container">
+
+<div class="form-box">
+
+<h2 class="text-center mb-4">Create Account</h2>
+
+<form id="registerForm">
+
+<div class="mb-3">
+<label>Full Name</label>
+<input type="text" class="form-control" id="name" placeholder="Enter Full Name">
+</div>
+
+<div class="mb-3">
+<label>Username</label>
+<input type="text" class="form-control" id="username" placeholder="Choose Username">
+<small id="usernameMessage"></small>
+</div>
+
+<div class="mb-3">
+<label>Email</label>
+<input type="email" class="form-control" id="email" placeholder="Enter Email">
+</div>
+
+<div class="mb-3">
+<label>Password</label>
+
+<div class="input-group">
+
+<input type="password" class="form-control" id="password" placeholder="Create Password">
+
+<button class="btn btn-outline-secondary" type="button" onclick="togglePassword('password',this)">
+<i class="bi bi-eye"></i>
+</button>
+
+</div>
+
+</div>
+
+<div class="mb-3">
+
+<label>Confirm Password</label>
+
+<div class="input-group">
+
+<input type="password" class="form-control" id="confirmPassword" placeholder="Confirm Password">
+
+<button class="btn btn-outline-secondary" type="button" onclick="togglePassword('confirmPassword',this)">
+<i class="bi bi-eye"></i>
+</button>
+
+</div>
+
+</div>
+
+<button class="btn btn-success w-100">
+Register
+</button>
+
+<p class="text-center mt-3">
+Already have an account?
+<a href="login.html">Login</a>
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="ajax.js"></script>
+<script src="script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
